@@ -186,11 +186,12 @@ const OTHERS = [
   { name: "baby-blocks 婴儿积木", tag: "开源", desc: "汉诺塔/不倒翁/12生肖,OpenSCAD参数化+硅胶浇注", url: "https://github.com/439436269-ctrl/baby-blocks" },
   { name: "dsh-superagent 主动式 agent", tag: "agent", desc: "把 GitHub issue 与飞书群消息变成工单：开独立 worktree 干活 → 提交 → 开 PR → 回到线程里回话；含 Windows 移植、任意 IM 桥接与超级会话调度（读别的会话、给别的会话发消息或中断）", url: "https://github.com/439436269-ctrl/dsh-superagent" },
   { name: "wifi-site-survey 家庭 WiFi 点位实测", tag: "开源", desc: "走到每个位置扫各 AP 信号、逐个 SSID 测吞吐，输出可直接写进报告的数据；含四个测量坑（连着扫信号偏低、刚连上测速偏低、多线程相加虚高、镜像站拦 UA）", url: "https://github.com/439436269-ctrl/wifi-site-survey" },
+  { name: "knowledge-index 本地知识索引", tag: "开源", desc: "对技能库 / 仓库 / 飞书 / NAS / 本地文档做只读元数据采集，生成 JSON 索引；检索用 jieba 分词 + SQLite FTS5 + BM25，附零服务端依赖的本地检索服务；公开样本已脱敏", url: "https://github.com/439436269-ctrl/knowledge-index" },
 ];
 
 const META = {
   owner: "vfvrpq",
-  updated: "2026-11-16",
+  updated: "2026-11-27",
   source: "飞书多维表格「开发项目」",
   github: "https://github.com/439436269-ctrl"
 };
